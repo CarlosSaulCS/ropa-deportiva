@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Outfit:wght@200;300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 25 50% 97%;
+    --foreground: 0 0% 15%;
+
+    --card: 25 40% 98%;
+    --card-foreground: 0 0% 15%;
+
+    --popover: 25 40% 98%;
+    --popover-foreground: 0 0% 15%;
+
+    --primary: 338 76% 60%;
+    --primary-foreground: 25 50% 97%;
+
+    --secondary: 338 40% 92%;
+    --secondary-foreground: 338 76% 40%;
+
+    --muted: 25 20% 93%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 320 60% 50%;
+    --accent-foreground: 25 50% 97%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 25 20% 90%;
+    --input: 25 20% 90%;
+    --ring: 338 76% 60%;
+
+    --radius: 0.25rem;
+
+    --sidebar-background: 25 40% 96%;
+    --sidebar-foreground: 0 0% 15%;
+    --sidebar-primary: 338 76% 60%;
+    --sidebar-primary-foreground: 25 50% 97%;
+    --sidebar-accent: 338 40% 92%;
+    --sidebar-accent-foreground: 0 0% 15%;
+    --sidebar-border: 25 20% 90%;
+    --sidebar-ring: 338 76% 60%;
+
+    --font-heading: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Outfit', system-ui, sans-serif;
+
+    --gradient-brand: linear-gradient(135deg, hsl(338 76% 60%), hsl(320 60% 50%));
+    --shadow-soft: 0 4px 20px -4px hsl(338 76% 60% / 0.15);
+    --shadow-card: 0 1px 3px hsl(0 0% 0% / 0.04);
+  }
+
+  .dark {
+    --background: 0 0% 5%;
+    --foreground: 25 30% 92%;
+    --card: 0 0% 8%;
+    --card-foreground: 25 30% 92%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 25 30% 92%;
+    --primary: 338 76% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 338 30% 15%;
+    --secondary-foreground: 338 76% 70%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 320 60% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 338 76% 60%;
+    --sidebar-background: 0 0% 8%;
+    --sidebar-foreground: 25 30% 92%;
+    --sidebar-primary: 338 76% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 338 30% 15%;
+    --sidebar-accent-foreground: 25 30% 92%;
+    --sidebar-border: 0 0% 15%;
+    --sidebar-ring: 338 76% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .gradient-brand {
+    background: var(--gradient-brand);
+  }
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+}
